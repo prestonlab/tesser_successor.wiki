@@ -3,8 +3,10 @@ Methods and code for analyzing data from the Tesser fMRI study using Successor R
 ## Stimuli
 
 ## Experiment
+Experiment code, stimuli, and instructions are located in: tesser_successor/TesserScan
 
 ## Data
+Behavioral data are located in: tesser_successor/Data
 
 ## Image acquisition
 
