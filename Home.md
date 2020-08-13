@@ -1,1 +1,5 @@
-Welcome to the tesser_successor wiki!
+Welcome to the Tesser Successor wiki!
+
+You can find the methods for the neuroimaging component of the Tesser fMRI study [here](https://github.com/prestonlab/tesser_successor/wiki/Tesser-Successor-paper-methods).
+
+You can find the code development for the modeling component of the Tesser fMRI study [here](https://github.com/prestonlab/tesser_successor/).
