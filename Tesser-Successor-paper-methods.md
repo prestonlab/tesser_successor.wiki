@@ -10,6 +10,9 @@ Behavioral data are located in: Dropbox/tesser_successor/Data and also /corral-r
 * 37 total participants, within each folder:
   * StructLearn_Part1_Run1, 2, 3, 4, 5
   * StructLearn_Part2_Run1, 2, 3, 4, 5, 6
+  * InductGen
+  * StructParse
+  * FinalGraph
 
 Neuroimaging data are located in: /corral-repl/utexas/prestonlab/tesser
 
