@@ -1,7 +1,7 @@
 Methods and code for analyzing data from the Tesser fMRI study using Successor Representation modeling.
 
 ## Stimuli
-Stimuli used for the experiment were 21 novel, 3D objects.
+The stimuli used in the experiment consisted of images of 21 novel, computer generated 3D objects (Schlichting et al., 2015, Hsu et al., 2014)
 
 ## Experiment
 Experiment code, stimuli, and instructions are located in: Dropbox/tesser_successor/TesserScan
@@ -19,10 +19,14 @@ Behavioral data are located in: Dropbox/tesser_successor/Data and also /corral-r
 Neuroimaging data are located in: /corral-repl/utexas/prestonlab/tesser
 
 ## Image acquisition
+Imaging data from the latter, scanned half of the temporal structure learning was collected with a 3T Siemens Skyra. There were a total of six functional scans acquired using a T2*-weighted multiband-accelerated EPI pulse sequence (TR: 2000ms, TE: 30ms, flip angle: 73°, FOV: 220mm, 75 slices, 1.7x1.7x1.7 mm voxels, multiband factor: 3, GRAPPA factor: 2, phase partial Fourier: 7/8). A field map (TR = 628ms, TE = 5ms/7.46ms, flip angle = 5°, 64 slices, 1.7×1.7×2mm voxels) was collected prior to the first and fourth functional scan to correct for distortions in the magnetic field. Two oblique coronal T2-weighted structural images were acquired perpendicular to the main axis of the hippocampus (TR: 13150ms, TE: 82 ms, flip angle: 150°, 60 slices, 0.4 x 0.4 mm in-plane resolution, 1.5 mm through-plane resolution). These images were co-registered and averaged to generate a mean coronal image for each participant. One T1-weighted 3D MPRAGE volumes was collected (TR: 1900ms, TE: 2.43ms, flip angle: 9°, FOV: 256 mm, 192 slices, 1x1x1mm voxels) to facilitate alignment and normalization of the functional data to the MNI-152 anatomical template (resampled to the resolution of the functional scans, 1.7mm isotropic voxels). 
 
 ## Analysis software
+Functional and anatomical images were preprocessed using FMRIB Software Library version 5.0 (FSL: http://fsl.fmrib.ox.ac.uk/fsl/) and Advanced Normalization Tools (ANTS)ref. 
 
 ## Image processing
+        The first field map was used to unwarp the first three runs’ scans; the second field map was used to unwarp remaining three runs’ scans. This was done to provide equally optimal unwarping for both scanned phases of the experiment, as any movements during the intervening break may have caused small changes in the magnetic field. Functional scans were motion corrected using MCFLIRT in FSL and then registered to the fourth functional run using affine transformations in ANTS. Non-brain structures were removed from the functional scans and MPRAGE using BET in FSL. Additional data processing was carried out using FEAT (FMRI Expert Analysis Tool) Version 6.00, part of FSL. The following pre-statistics processing was applied: field map-based EPI unwarping using FUGUE (Jenkinson, 2003); spatial smoothing using a Gaussian kernel of FWHM (full width at half maximum) 4.0mm; grand-mean intensity normalization of the entire 4D dataset by a single multiplicative factor; highpass temporal filtering. 
+ 	Each participant’s MPRAGE and mean coronal structural images were registered to their functional data and using affine transformations implemented in ANTS. Functional data was also aligned and normalized to the MNI-152 anatomical template. Transformations were computed for the MPRAGE and the mean coronal image to the MPRAGE. Appropriate transformations were concatenated and applied such that all structural images were moved to functional space and resampled to functional dimensions. For each registration to functional space (MPRAGE and mean coronal), resampling occurred only once. Brain extraction for the mean coronal image was performed using the brain mask from the MPRAGE. All analyses were carried out in the native functional space of each participant.
 
 ## Anatomical template and ROIs
 
