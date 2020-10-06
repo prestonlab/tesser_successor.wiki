@@ -7,6 +7,8 @@ Experiment code, stimuli, and instructions are located in: Dropbox/tesser_succes
 
 ## Data
 Behavioral data are located in: Dropbox/tesser_successor/Data
+* 
+Neuroimaging data are located in: /corral-repl/utexas/prestonlab/tesser
 
 ## Image acquisition
 
