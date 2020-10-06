@@ -7,6 +7,7 @@ Experiment code, stimuli, and instructions are located in: Dropbox/tesser_succes
 
 ## Data
 Behavioral data are located in: Dropbox/tesser_successor/Data and also /corral-repl/utexas/prestonlab/tesser/behav
+
 37 total participants, within each folder:
   * StructLearn_Part1_Run1, 2, 3, 4, 5
   * StructLearn_Part2_Run1, 2, 3, 4, 5, 6
