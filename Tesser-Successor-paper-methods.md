@@ -6,8 +6,10 @@ Methods and code for analyzing data from the Tesser fMRI study using Successor R
 Experiment code, stimuli, and instructions are located in: Dropbox/tesser_successor/TesserScan
 
 ## Data
-Behavioral data are located in: Dropbox/tesser_successor/Data
-* 
+Behavioral data are located in: Dropbox/tesser_successor/Data and also /corral-repl/utexas/prestonlab/tesser/behav
+* 37 total participants
+*
+
 Neuroimaging data are located in: /corral-repl/utexas/prestonlab/tesser
 
 ## Image acquisition
