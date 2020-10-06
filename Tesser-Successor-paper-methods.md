@@ -1,6 +1,7 @@
 Methods and code for analyzing data from the Tesser fMRI study using Successor Representation modeling.
 
 ## Stimuli
+Stimuli used for the experiment were 21 novel, 3D objects.
 
 ## Experiment
 Experiment code, stimuli, and instructions are located in: Dropbox/tesser_successor/TesserScan
