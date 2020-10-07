@@ -39,13 +39,16 @@ The preprocessing scripts used for the image processing steps detailed above can
 * run_mni_warp.sh
 * run_unwarp_filter_smooth.sh
 * run_register_anatomy.sh
+
+## Anatomical template and ROIs
+The scripts used for generating anatomical templates and ROIs can also be found in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing`. They are comprised of the following bash files: 
 * rois_mni.sh
 * rois_freesurfer.sh
 * run_segmentation.sh
 * run_ants_warp.sh
 * rois_ants.sh
 
-## Anatomical template and ROIs
+We generated left, right, and bilateral hippocampal ROIs, and their head, body, and tail. We also generated hippocampal subfield ROIs. 
 
 ## Estimation of item-level activation processing
 
