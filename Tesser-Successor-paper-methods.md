@@ -30,6 +30,23 @@ The first field map was used to unwarp the first three runs’ scans; the second
 Each participant’s MPRAGE and mean coronal structural images were registered to their functional data and using affine transformations implemented in ANTS. Functional data was also aligned and normalized to the MNI-152 anatomical template. Transformations were computed for the MPRAGE and the mean coronal image to the MPRAGE. Appropriate transformations were concatenated and applied such that all structural images were moved to functional space and resampled to functional dimensions. For each registration to functional space (MPRAGE and mean coronal), resampling occurred only once. Brain extraction for the mean coronal image was performed using the brain mask from the MPRAGE. All analyses were carried out in the native functional space of each participant.
 
 The preprocessing scripts used for the image processing steps detailed above can be found in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing`. They are comprised of:
+* run_setup_subject.sh
+* run_cleanup_subject.sh
+* run_freesurfer.sh
+* run_bias_correction.sh
+* run_register_bold.sh
+* brain_extraction.sh
+* run_mni_warp.sh
+* run_unwarp_filter_smooth.sh
+* run_register_anatomy.sh
+* rois_mni.sh
+* rois_freesurfer.sh
+* run_segmentation.sh
+* run_ants_warp.sh
+* rois_ants.sh
+
+
+
 
 ## Anatomical template and ROIs
 
