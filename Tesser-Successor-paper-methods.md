@@ -48,9 +48,10 @@ The scripts used for generating anatomical templates and ROIs can also be found 
 * run_ants_warp.sh
 * rois_ants.sh
 
-We generated left, right, and bilateral hippocampal ROIs, and their head, body, and tail. We also generated hippocampal subfield ROIs. 
+We generated left, right, and bilateral hippocampal ROIs, and their head, body, and tail. We also generated hippocampal subfield ROIs. The ROIs can be found in `/corral-repl/utexas/prestonlab/tesser/batch/rois`
 
-## Estimation of item-level activation processing
+## Item-level activation analysis
+The script used generate files to determine item-level activation for each object presentation during StructLearn_Part2_Run1...5 can be found in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing/run_item_rep.sh`
 
 ## Representational similarity analysis
 
