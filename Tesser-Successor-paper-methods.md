@@ -55,7 +55,7 @@ The script used generate files to determine item-level activation for each objec
 
 ## Representational similarity analysis
 * `tesser_volinfo.m`
-creates a .mat file that has ***_four_*** columns, which correspond to ***1.*** run, 2. node/object (1-21), 3. community member (1, 2, 3), 4. community boundary (1) or non-boundary (0)
+creates a .mat file that has ***four*** columns, which correspond to ***1.*** run, ***2.*** node/object (1-21), ***3.*** community member (1, 2, 3), ***4.*** community boundary (1) or non-boundary (0)
 -
 
 ## Successor representation analysis 
