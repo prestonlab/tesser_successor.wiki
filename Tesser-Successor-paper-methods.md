@@ -54,7 +54,7 @@ We generated left, right, and bilateral hippocampal ROIs, and their head, body, 
 The script used generate files to determine item-level activation for each object presentation during StructLearn_Part2_Run1...5 can be found in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing/run_item_rep.sh`
 
 ## Representational similarity analysis
-* tesser_volinfo.m
+* `tesser_volinfo.m`
 creates a .mat file that has four columns, which correspond to 1. run, 2. node/object (1-21), 3. community member (1, 2, 3), 4. community boundary (1) or non-boundary (0)
 -
 
