@@ -50,17 +50,21 @@ The scripts used for generating anatomical templates and ROIs can also be found 
 
 We generated left, right, and bilateral hippocampal ROIs, and their head, body, and tail. We also generated hippocampal subfield ROIs. The ROIs can be found in `/corral-repl/utexas/prestonlab/tesser/batch/rois`
 
-## Item-level activation analysis
-The script used generate files to determine item-level activation for each object presentation during StructLearn_Part2_Run1...5 can be found in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing/run_item_rep.sh`
+## Item-level activation representational similarity analysis (RSA)
+* `export_onsets_rsa2_all_participants.m` creates 6 .txt files for each participant. Each of these text files contains six columns: ***1.*** trial number ***2.*** onset time (in seconds) ***3.*** TR number ***4.*** sequence type (1 = random walk, 2 = true-random) ***5.*** object number ***6.*** item duration (all set as 0 to model impulse function with spike instead of boxcar HRF). There are 151 rows in each of the .txt files, each of which corresponds to the the trials presented to the participants during the scan. These text files are located in: `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa_event_textfiles`
+* `createbseries_rsa2_4mm_allevents.py` uses the function detailed in `create_beta_matrix.py` to create the beta series .nii.gz images for each trial for a given participant and run
+* `merge_betas_rsa2_4mm_allevents.sh` and `run_mergebetas_allevents.sh` merge the beta series images. These can be found in `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_betaseries_allevents`
+* `rsa2_4mm_allevents.py` and `run_rsa2_4mm_allevents.sh` run the RSA and saves .txt files by participant and ROI in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth_allevents`
 
-## Representational similarity analysis
+
+## Averaged representational similarity analysis (RSA)
 * `tesser_volinfo.m`
 creates a .mat file that has ***four*** columns, which correspond to ***1.*** run, ***2.*** node/object (1-21), ***3.*** community member (1, 2, 3), ***4.*** community boundary (1) or non-boundary (0). This script generates the markers for each of the experimental trials for the analysis. There are 126 rows, each of which corresponds to the eventually averaged presentation of the two true-random trials of a run.
 * `export_onsets_rsa2.m` 
-creates 126 .txt files. Each of these files corresponds to one of the 6 runs, and one of the 21 objects presented during the true-random trials within that run. Each of these text files contain three columns: ***1.*** onset time (in seconds) ***2.*** item duration (set as 0 to model impulse function with spike instead of boxcar HRF) ***3.*** item weight (set as 1). There are two rows in each of the .txt files, each of which corresponds to the the two appearances of the object during the true-random trials. The two appearances of these objects are averaged for the RSA. These text files are located in: `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa2_textfiles`
+creates 126 .txt files for each participant. Each of these files corresponds to one of the 6 runs, and one of the 21 objects presented during the true-random trials within that run. Each of these text files contain three columns: ***1.*** onset time (in seconds) ***2.*** item duration (set as 0 to model impulse function with spike instead of boxcar HRF) ***3.*** item weight (set as 1). There are two rows in each of the .txt files, each of which corresponds to the the two appearances of the object during the true-random trials. The two appearances of these objects are averaged for the RSA. These text files are located in: `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa2_textfiles`
 * within `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/` the `rsa2_template.fsf` is used as a template to create .fsf files using the onset files generated above. More specifically, the `modelmaker_rsa2.sh` script is used to create the .fsf betas file, which can be found in `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa2_designfsf` There are 228 .fsf files that are generated. 
 * `matmaker_rsa2_all.m` creates the design matracies for the beta series. The output are 228 .mat files, one for each of the 6 runs of the subjects, and can be found in `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa2_designmat`
-* `createbetaseries_rsa2_4mm.py` creates the beta series for each individual subject. This results in 126 beta files, and these files are located in `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_betasall` 
+* `createbetaseries_rsa2_4mm.py` creates the beta series .nii.gz images for each individual subject. This results in 126 beta files, and these files are located in `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_betasall` 
 * `merge_betas.sh` zips together all those 126 generated betas within `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_bertaseries`
 * `rsa2_4mm.py` runs the RSA and saves out the results in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth` This creates huge .txt files iwth a matrix saved out for each area of the brain that the RSA has been run on for a given subject.
 
