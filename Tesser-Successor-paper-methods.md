@@ -61,7 +61,7 @@ creates 126 .txt files. Each of these files corresponds to one of the 6 runs, an
 * within `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/` the `rsa2_template.fsf` is used as a template to create .fsf files using the onset files generated above. More specifically, the `modelmaker_rsa2.sh` script is used to create the .fsf betas file, which can be found in `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa2_designfsf` There are 228 .fsf files that are generated. 
 * `matmaker_rsa2_all.m` creates the design matracies for the beta series. The output are 228 .mat files, one for each of the 6 runs of the subjects, and can be found in `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa2_designmat`
 * `createbetaseries_rsa2_4mm.py` creates the beta series for each individual subject. This results in 126 beta files, and these files are located in `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_betasall` 
-* `merge_betas.sh` zips together all those 126 generated betas within `tesser_xxx/model/rsa2_4mm_bertaseries`
+* `merge_betas.sh` zips together all those 126 generated betas within `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_bertaseries`
 * `rsa2_4mm.py` runs the RSA and saves out the results in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth` This creates huge .txt files iwth a matrix saved out for each area of the brain that the RSA has been run on for a given subject.
 
 ## Successor representation analysis 
