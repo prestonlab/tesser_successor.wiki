@@ -50,6 +50,9 @@ The scripts used for generating anatomical templates and ROIs can also be found 
 
 We generated left, right, and bilateral hippocampal ROIs, and their head, body, and tail. We also generated hippocampal subfield ROIs. The ROIs can be found in `/corral-repl/utexas/prestonlab/tesser/batch/rois`
 
+## Unwarp filter smooth for item-level RSA and averaged RSA differed
+* `unwarp_fiter_smooth_notemp_xxx.fsf` was used for item-level RSA and `unwarp_filter_smooth_xxx.fsf` was used for averaged RSA. You can find these .fsf files in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing/unwarp_filter_smooth`
+
 ## Item-level activation representational similarity analysis (RSA)
 * `export_onsets_rsa2_all_participants.m` creates 6 .txt files for each participant. Each of these text files contains six columns: ***1.*** trial number ***2.*** onset time (in seconds) ***3.*** TR number ***4.*** sequence type (1 = random walk, 2 = true-random) ***5.*** object number ***6.*** item duration (all set as 0 to model impulse function with spike instead of boxcar HRF). There are 151 rows in each of the .txt files, each of which corresponds to the the trials presented to the participants during the scan. These text files are located in: `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa_event_textfiles`
 * `createbseries_rsa2_4mm_allevents.py` uses the function detailed in `create_beta_matrix.py` to create the beta series .nii.gz images for each trial for a given participant and run
