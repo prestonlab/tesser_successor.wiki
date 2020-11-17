@@ -56,7 +56,7 @@ The script used generate files to determine item-level activation for each objec
 ## Representational similarity analysis
 * `tesser_volinfo.m`
 creates a .mat file that has ***four*** columns, which correspond to ***1.*** run, ***2.*** node/object (1-21), ***3.*** community member (1, 2, 3), ***4.*** community boundary (1) or non-boundary (0). This script generates the markers for each of the experimental trials for the analysis. There are 126 rows, each of which corresponds to the eventually averaged presentation of the two true-random trials of a run.
-* `export_onsets_rsa2_all.m` 
-creates 
+* `export_onsets_rsa2.m` 
+creates 126 .txt files. Each of these files corresponds to one of the 6 runs, and one of the 21 objects presented during the true-random trials within that run. Each of these text files contain three columns: ***1.*** onset time (in seconds) ***2.*** item duration (set as 0 to model impulse function with spike instead of boxcar HRF) ***3.*** item weight (set as 1). There are two rows in each of the .txt files, each of which corresponds to the the two appearances of the object during the true-random trials. The two appearances of these objects are averaged for the RSA. These text files are located on `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa2_textfiles`
 
 ## Successor representation analysis 
