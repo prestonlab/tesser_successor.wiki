@@ -60,7 +60,7 @@ We generated left, right, and bilateral hippocampal ROIs, and their head, body, 
 * `rsa2_4mm_allevents.py` and `run_rsa2_4mm_allevents.sh` run the RSA and saves .txt files by participant and ROI in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth_allevents`
 * These are saved 
 
-## Averaged representational similarity analysis (RSA)
+## LS-Means Averaged representational similarity analysis (RSA)
 * `tesser_volinfo.m`
 creates a .mat file that has ***four*** columns, which correspond to ***1.*** run, ***2.*** node/object (1-21), ***3.*** community member (1, 2, 3), ***4.*** community boundary (1) or non-boundary (0). This script generates the markers for each of the experimental trials for the analysis. There are 126 rows, each of which corresponds to the eventually averaged presentation of the two true-random trials of a run.
 * `export_onsets_rsa2.m` 
@@ -71,4 +71,7 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 * `merge_betas.sh` zips together all those 126 generated betas within `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_bertaseries`
 * `rsa2_4mm.py` runs the RSA and saves out the results in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth` This creates huge .txt files with a matrix saved out for each area of the brain that the RSA has been run on for a given subject.
 
-## Successor representation analysis 
+## Generating community-level and object-level similarity from LS-Means and item-level RSA
+#  LS-Means
+
+# Item-level RSA
