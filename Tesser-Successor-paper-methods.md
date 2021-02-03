@@ -73,5 +73,9 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 
 # Generating community-level and object-level similarity from LS-Means and item-level RSA
 ##  LS-Means
+* `RSA_LSMeans_scrambled.ipynb`
 
 ## Item-level RSA
+* `RSA_allevents_scrambled.ipynb`
+* `RSA_allevents_structured.ipynb`
+* `RSA_allevents_structured_trialsrem.ipynb`
