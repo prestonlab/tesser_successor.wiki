@@ -50,7 +50,7 @@ The scripts used for generating anatomical templates and ROIs can also be found 
 
 We generated left, right, and bilateral hippocampal ROIs, and their head, body, and tail. We also generated hippocampal subfield ROIs. The ROIs can be found in `/corral-repl/utexas/prestonlab/tesser/batch/rois`
 
-## Unwarp filter smooth for item-level RSA and averaged RSA differed
+## Unwarp filter smooth for item-level RSA and LS-means averaged RSA differed
 * `unwarp_fiter_smooth_notemp_xxx.fsf` was used for item-level RSA and `unwarp_filter_smooth_xxx.fsf` was used for LS-means averaged RSA. You can find these .fsf files in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing/unwarp_filter_smooth`
 
 # Item-level activation representational similarity analysis (RSA)
