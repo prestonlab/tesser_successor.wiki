@@ -53,14 +53,14 @@ We generated left, right, and bilateral hippocampal ROIs, and their head, body, 
 ## Unwarp filter smooth for item-level RSA and averaged RSA differed
 * `unwarp_fiter_smooth_notemp_xxx.fsf` was used for item-level RSA and `unwarp_filter_smooth_xxx.fsf` was used for LS-means averaged RSA. You can find these .fsf files in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing/unwarp_filter_smooth`
 
-## Item-level activation representational similarity analysis (RSA)
+# Item-level activation representational similarity analysis (RSA)
 * `export_onsets_rsa2_all_participants.m` creates 6 .txt files for each participant. Each of these text files contains six columns: ***1.*** trial number ***2.*** onset time (in seconds) ***3.*** TR number ***4.*** sequence type (0 = fixation, 1 = random walk, 2 = true-random) ***5.*** object number ***6.*** item duration (all set as 0 to model impulse function with spike instead of boxcar HRF). There are 151 rows in each of the .txt files, each of which corresponds to the the trials presented to the participants during the scan. These text files are located in: `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa_event_textfiles`
 * `createbseries_rsa2_4mm_allevents.py` uses the function detailed in `create_beta_matrix.py` to create the beta series .nii.gz images for each trial for a given participant and run
 * `merge_betas_rsa2_4mm_allevents.sh` and `run_mergebetas_allevents.sh` merge the beta series images. These can be found in `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_betaseries_allevents`
 * `rsa2_4mm_allevents.py` and `run_rsa2_4mm_allevents.sh` run the RSA and saves .txt files by participant and ROI in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth_allevents`
 * These are saved 
 
-## LS-Means Averaged representational similarity analysis (RSA)
+# LS-Means Averaged representational similarity analysis (RSA)
 * `tesser_volinfo.m`
 creates a .mat file that has ***four*** columns, which correspond to ***1.*** run, ***2.*** node/object (1-21), ***3.*** community member (1, 2, 3), ***4.*** community boundary (1) or non-boundary (0). This script generates the markers for each of the experimental trials for the analysis. There are 126 rows, each of which corresponds to the eventually averaged presentation of the two true-random trials of a run.
 * `export_onsets_rsa2.m` 
