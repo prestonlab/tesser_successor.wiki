@@ -51,7 +51,7 @@ The scripts used for generating anatomical templates and ROIs can also be found 
 We generated left, right, and bilateral hippocampal ROIs, and their head, body, and tail. We also generated hippocampal subfield ROIs. The ROIs can be found in `/corral-repl/utexas/prestonlab/tesser/batch/rois`
 
 ## Unwarp filter smooth for item-level RSA and averaged RSA differed
-* `unwarp_fiter_smooth_notemp_xxx.fsf` was used for item-level RSA and `unwarp_filter_smooth_xxx.fsf` was used for averaged RSA. You can find these .fsf files in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing/unwarp_filter_smooth`
+* `unwarp_fiter_smooth_notemp_xxx.fsf` was used for item-level RSA and `unwarp_filter_smooth_xxx.fsf` was used for LS-means averaged RSA. You can find these .fsf files in `/corral-repl/utexas/prestonlab/tesser/batch/preprocessing/unwarp_filter_smooth`
 
 ## Item-level activation representational similarity analysis (RSA)
 * `export_onsets_rsa2_all_participants.m` creates 6 .txt files for each participant. Each of these text files contains six columns: ***1.*** trial number ***2.*** onset time (in seconds) ***3.*** TR number ***4.*** sequence type (0 = fixation, 1 = random walk, 2 = true-random) ***5.*** object number ***6.*** item duration (all set as 0 to model impulse function with spike instead of boxcar HRF). There are 151 rows in each of the .txt files, each of which corresponds to the the trials presented to the participants during the scan. These text files are located in: `/corral-repl/utexas/prestonlab/tesser/batch/analysis/rsa_beta/rsa_event_textfiles`
@@ -72,10 +72,10 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 * `rsa2_4mm.py` runs the RSA and saves out the results in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth` This creates huge .txt files with a matrix saved out for each area of the brain that the RSA has been run on for a given subject.
 
 # Generating community-level and object-level similarity from LS-Means and item-level RSA
-##  LS-Means
-* `RSA_LSMeans_scrambled.ipynb`
-
 ## Item-level RSA
 * `RSA_allevents_scrambled.ipynb`
 * `RSA_allevents_structured.ipynb`
 * `RSA_allevents_structured_trialsrem.ipynb`
+
+##  LS-Means
+* `RSA_LSMeans_scrambled.ipynb`
