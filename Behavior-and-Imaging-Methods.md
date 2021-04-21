@@ -58,7 +58,7 @@ We generated left, right, and bilateral hippocampal ROIs, and their head, body, 
 * `createbseries_rsa2_4mm_allevents.py` uses the function detailed in `create_beta_matrix.py` to create the beta series .nii.gz images for each trial for a given participant and run
 * `merge_betas_rsa2_4mm_allevents.sh` and `run_mergebetas_allevents.sh` merge the beta series images. These can be found in `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_betaseries_allevents`
 * `rsa2_4mm_allevents.py` and `run_rsa2_4mm_allevents.sh` run the RSA and saves .txt files by participant and ROI in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth_allevents`
-* These are saved 
+* These are saved on Dropbox in `tesser_successor/Data/item_betas`
 
 # LS-Means Averaged representational similarity analysis (RSA)
 * `tesser_volinfo.m`
@@ -70,6 +70,7 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 * `createbetaseries_rsa2_4mm.py` creates the beta series .nii.gz images for each individual subject. This results in 126 beta files, and these files are located in `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_betasall` 
 * `merge_betas.sh` zips together all those 126 generated betas within `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_bertaseries`
 * `rsa2_4mm.py` runs the RSA and saves out the results in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth` This creates huge .txt files with a matrix saved out for each area of the brain that the RSA has been run on for a given subject.
+* These are saved on Dropbox in `tesser_successor/Data/scrambled_betas`
 
 # Generating community-level and object-level similarity from LS-Means and item-level RSA
 ## Item-level RSA
