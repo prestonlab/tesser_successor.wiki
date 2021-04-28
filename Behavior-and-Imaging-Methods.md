@@ -72,6 +72,7 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 * `merge_betas.sh` zips together all those 126 generated betas within `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_bertaseries`
 * `rsa2_4mm.py` runs the RSA and saves out the results in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth` This creates huge .txt files with a matrix saved out for each area of the brain that the RSA has been run on for a given subject.
 * These are saved on Dropbox in `tesser_successor/Data/scrambled_betas`
+* For a given .txt file within /scrambled_betas, they are titled as [SubjNum]_betas_[ROI].txt. Each of these files contains a 126*126 array comparing each trial from the scrambled walks in the scanned portion of the experiment to another. Within each of the 6 runs, there were 2 scrambled walks with 21 trials each which were averaged, and thus across all of the 6 runs there was a total of 126 trials (in order) from scrambled walks compared against one another. You can find the information corresponding for the trials for each of the runs in '/Users/athulapudhiyidath/Dropbox/Experiments/tesser_successor/TesserScan/rsa_scram_info' within the text file titled 'tesser_scram_volinfo.txt'
 
 # Generating community-level and object-level similarity from LS-Means and item-level RSA
 ## Item-level RSA
