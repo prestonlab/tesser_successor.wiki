@@ -59,7 +59,7 @@ We generated left, right, and bilateral hippocampal ROIs, and their head, body, 
 * `merge_betas_rsa2_4mm_allevents.sh` and `run_mergebetas_allevents.sh` merge the beta series images. These can be found in `/corral-repl/utexas/prestonlab/tesser/tesser_xxx/model/rsa2_4mm_betaseries_allevents`
 * `rsa2_4mm_allevents.py` and `run_rsa2_4mm_allevents.sh` run the RSA and saves .txt files by participant and ROI in `/corral-repl/utexas/prestonlab/tesser/resutlts/rsa2_4mm_smooth_allevents`
 * These are saved on Dropbox in `tesser_successor/Data/item_betas`
-* For a given .txt file within /item_betas, they are titled as [SubjNum]__betas__[ROI].txt. Each of these files contains a 906 x 906 array comparing each TR in the experiment to another. There were 6 runs with 151 TRs presented in each of the 6 runs (for a total of 906 TRs). In a given run, the first 2 TRs and the last two TRs of a given run (4 total) correspond to fixation crosses presented. The remaining 147 TRs correspond to the objects presented to the participants. 
+* For a given .txt file within /item_betas, they are titled as [SubjNum]*_*betas*_*[ROI].txt. Each of these files contains a 906 x 906 array comparing each TR in the experiment to another. There were 6 runs with 151 TRs presented in each of the 6 runs (for a total of 906 TRs). In a given run, the first 2 TRs and the last two TRs of a given run (4 total) correspond to fixation crosses presented. The remaining 147 TRs correspond to the objects presented to the participants. 
 
 # LS-Means Averaged representational similarity analysis (RSA)
 * `tesser_volinfo.m`
