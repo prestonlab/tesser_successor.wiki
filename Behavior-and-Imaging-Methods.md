@@ -74,12 +74,12 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 * These are saved on Dropbox in `tesser_successor/Data/scrambled_betas`
 * For a given .txt file within /scrambled_betas, they are titled as [SubjNum]\_betas\_[ROI].txt. Each of these files contains a 126*126 array comparing each trial from the scrambled walks in the scanned portion of the experiment to another. Within each of the 6 runs, there were 2 scrambled walks with 21 trials each which were averaged, and thus across all of the 6 runs there was a total of 126 trials (in order) from scrambled walks compared against one another. You can find the information corresponding for the trials for each of the runs in `/Users/athulapudhiyidath/Dropbox/Experiments/tesser_successor/TesserScan/rsa_scram_info` within the text file titled `tesser_scram_volinfo.txt`
 
-# Generating community-level and object-level similarity from LS-Means and item-level RSA
-## Item-level RSA
+# Generating community-level and object-level similarity from Item-Level RSA and LS-Means Averaged RSA 
+## Item-Level RSA
 These are saved in `tesser_successor/jupyter/`
 * `RSA_allevents_scrambled.ipynb`
 * `RSA_allevents_structured.ipynb`
 * `RSA_allevents_structured_trialsrem.ipynb`
 
-##  LS-Means
+##  LS-Means Averaged RSA 
 * `RSA_LSMeans_scrambled.ipynb`
