@@ -95,4 +95,4 @@ The above script generate a set of .csv files of averaged RSAs by ROI and subjec
 `tesser_successor/Data/items_betas/averaged/[ROI]`
 
 The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in:
-These are saved in `tesser_successor/Data/items_betas/averaged` with .csv files corresponding to scrambled or structured portions of the task, and when trials are removed from the similarity calculations.
+These are saved in `tesser_successor/Data/items_betas/averaged` with .csv files corresponding to scrambled or structured portions of the task, and when temporally autocorrelated trials are removed from the similarity calculations.
