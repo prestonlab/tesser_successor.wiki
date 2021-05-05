@@ -76,10 +76,11 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 
 # Generating community-level and object-level similarity from Item-Level RSA and LS-Means Averaged RSA 
 ## Item-Level RSA
-These are saved in `tesser_successor/jupyter/`
+These are saved in `tesser_successor/Data/items_betas/averaged`
 * `RSA_allevents_scrambled.ipynb`
 * `RSA_allevents_structured.ipynb`
 * `RSA_allevents_structured_trialsrem.ipynb`
 
 ##  LS-Means Averaged RSA 
+These are saved in `tesser_successor/Data/scrambled_betas/averaged`
 * `RSA_LSMeans_scrambled.ipynb`
