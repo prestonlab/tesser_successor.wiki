@@ -75,10 +75,9 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 * For a given .txt file within /scrambled_betas, they are titled as [SubjNum]\_betas\_[ROI].txt. Each of these files contains a 126*126 array comparing each trial from the scrambled walks in the scanned portion of the experiment to another. Within each of the 6 runs, there were 2 scrambled walks with 21 trials each which were averaged, and thus across all of the 6 runs there was a total of 126 trials (in order) from scrambled walks compared against one another. You can find the information corresponding for the trials for each of the runs in `/Users/athulapudhiyidath/Dropbox/Experiments/tesser_successor/TesserScan/rsa_scram_info` within the text file titled `tesser_scram_volinfo.txt`
 
 # Generating community-level and object-level similarity from Item-Level RSA and LS-Means Averaged RSA 
-## Item-Level RSA
+## Item-Level RSA -- Scrambled Portions of run
 * `RSA_allevents_scrambled.ipynb`
-* `RSA_allevents_structured.ipynb`
-* `RSA_allevents_structured_trialsrem.ipynb`
+- output files located in `/Users/athulapudhiyidath/Dropbox/Experiments/tesser_successor/Data/item_betas/averaged`
 
 The above scripts generate a set of .csv files of averaged RSAs by ROI and subject, which can be found in:
 `tesser_successor/Data/scrambled_betas/averaged/[ROI]`
@@ -87,8 +86,12 @@ The above scripts also generate a set of .csv files of averaged within- and acro
 These are saved in `tesser_successor/Data/scrambled_betas/averaged` within `LSMeans_scrambled_roi_WithinAcross_Subject.csv` and `LSMeans_scrambled_roi_WithinAcross_Overall.csv`
 
 
+## Item-Level RSA -- Structured Portions of run
+* `RSA_allevents_structured.ipynb`
+* `RSA_allevents_structured_trialsrem.ipynb`
 
-##  LS-Means Averaged RSA 
+
+##  LS-Means Averaged RSA -- Scrambled portions of run (only)
 * `RSA_LSMeans_scrambled.ipynb`
 
 The above script generate a set of .csv files of averaged RSAs by ROI and subject, which can be found in:
