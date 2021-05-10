@@ -100,10 +100,10 @@ The above script generate a set of .csv files of averaged RSAs by ROI and subjec
 `tesser_successor/Data/items_betas/averaged/[ROI]/[SubjNum]_[ROI]_allevents_scrambled_ItemSim.csv`
 
 The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in `tesser_successor/Data/item_betas/averaged` within: 
-+ `singletrial_scrambled_roi_WithinAcross_Subject.csv` 
++ `allevents_scrambled_roi_WithinAcross_Subject.csv` 
 This has ________
 
-+ `singletrial_scrambled_roi_WithinAcross_Overall.csv`
++ `allevents_scrambled_roi_WithinAcross_Overall.csv`
 This has ________
 
 # Comparing behavioral and neural response
