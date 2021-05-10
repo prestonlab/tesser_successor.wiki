@@ -83,8 +83,10 @@ The above scripts generate a set of .csv files of averaged RSAs of the 21 object
 `tesser_successor/Data/scrambled_betas/averaged/[ROI]`
 
 The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in `tesser_successor/Data/scrambled_betas/averaged` within: 
-- `LSMeans_scrambled_roi_WithinAcross_Subject.csv` 
-- `LSMeans_scrambled_roi_WithinAcross_Overall.csv`
+`LSMeans_scrambled_roi_WithinAcross_Subject.csv` 
+This has ________ 
+`LSMeans_scrambled_roi_WithinAcross_Overall.csv`
+This has ________
 
 
 ## Item-Level RSA -- Structured Portions of Runs
@@ -99,7 +101,10 @@ The above script generate a set of .csv files of averaged RSAs by ROI and subjec
 `tesser_successor/Data/items_betas/averaged/[ROI]`
 
 The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in `tesser_successor/Data/item_betas/averaged` within: 
-- `singletrial_scrambled_roi_WithinAcross_Subject.csv` 
-- `singletrial_scrambled_roi_WithinAcross_Overall.csv`
+`singletrial_scrambled_roi_WithinAcross_Subject.csv` 
+This has ________
+
+`singletrial_scrambled_roi_WithinAcross_Overall.csv`
+This has ________
 
 # Comparing behavioral and neural response
