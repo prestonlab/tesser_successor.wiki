@@ -79,11 +79,12 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 * `RSA_allevents_scrambled.ipynb`
 - output files located in `/Users/athulapudhiyidath/Dropbox/Experiments/tesser_successor/Data/item_betas/averaged`
 
-The above scripts generate a set of .csv files of averaged RSAs by ROI and subject, which can be found in:
+The above scripts generate a set of .csv files of averaged RSAs of the 21 objects by ROI and subject, which can be found in:
 `tesser_successor/Data/scrambled_betas/averaged/[ROI]`
 
-The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in:
-These are saved in `tesser_successor/Data/scrambled_betas/averaged` within `LSMeans_scrambled_roi_WithinAcross_Subject.csv` and `LSMeans_scrambled_roi_WithinAcross_Overall.csv`
+The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in `tesser_successor/Data/scrambled_betas/averaged` within: 
+- `LSMeans_scrambled_roi_WithinAcross_Subject.csv` 
+- `LSMeans_scrambled_roi_WithinAcross_Overall.csv`
 
 
 ## Item-Level RSA -- Structured Portions of Runs
@@ -97,7 +98,8 @@ These are saved in `tesser_successor/Data/scrambled_betas/averaged` within `LSMe
 The above script generate a set of .csv files of averaged RSAs by ROI and subject, which can be found in:
 `tesser_successor/Data/items_betas/averaged/[ROI]`
 
-The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in:
-These are saved in `tesser_successor/Data/items_betas/averaged` with .csv files corresponding to scrambled or structured portions of the task, and when temporally autocorrelated trials are removed from the similarity calculations.
+The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in `tesser_successor/Data/item_betas/averaged` within: 
+- `singletrial_scrambled_roi_WithinAcross_Subject.csv` 
+- `singletrial_scrambled_roi_WithinAcross_Overall.csv`
 
 # Comparing behavioral and neural response
