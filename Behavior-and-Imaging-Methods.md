@@ -80,7 +80,7 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 - output files located in `/Users/athulapudhiyidath/Dropbox/Experiments/tesser_successor/Data/item_betas/averaged`
 
 The above scripts generate a set of .csv files of averaged RSAs of the 21 objects by ROI and subject, which can be found in:
-`tesser_successor/Data/scrambled_betas/averaged/[ROI]`
+`tesser_successor/Data/scrambled_betas/averaged/[ROI]/[SubjNum]_[ROI]_LSmeans_scrambled_ItemSim.csv`
 
 The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in `tesser_successor/Data/scrambled_betas/averaged` within: 
 `LSMeans_scrambled_roi_WithinAcross_Subject.csv` 
@@ -98,7 +98,7 @@ This has ________
 * `RSA_LSMeans_scrambled.ipynb`
 
 The above script generate a set of .csv files of averaged RSAs by ROI and subject, which can be found in:
-`tesser_successor/Data/items_betas/averaged/[ROI]`
+`tesser_successor/Data/items_betas/averaged/[ROI]/[SubjNum]_[ROI]_allevents_scrambled_ItemSim.csv`
 
 The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in `tesser_successor/Data/item_betas/averaged` within: 
 `singletrial_scrambled_roi_WithinAcross_Subject.csv` 
