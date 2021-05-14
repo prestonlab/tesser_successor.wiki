@@ -78,7 +78,7 @@ creates 126 .txt files for each participant. Each of these files corresponds to 
 ## Item-Level RSA -- Scrambled Portions of Runs
 * `RSA_allevents_scrambled.ipynb`
 
-The above scripts generate a set of .csv files of averaged RSAs of the 21 objects by ROI and subject, which can be found in:
+The above scripts generate a set of .csv files of averaged RSAs of the 21 objects (in a 21x21 similarity matrix) by ROI and subject, which can be found in:
 `tesser_successor/Data/scrambled_betas/averaged/[ROI]/[SubjNum]_[ROI]_LSmeans_scrambled_ItemSim.csv`
 
 The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in `tesser_successor/Data/scrambled_betas/averaged` within: 
@@ -92,7 +92,7 @@ This has overall within/across community by ROI, i.e. averaged across all subjec
 ##  LS-Means Averaged RSA -- Scrambled Portions of Runs 
 * `RSA_LSMeans_scrambled.ipynb`
 
-The above script generate a set of .csv files of averaged RSAs by ROI and subject, which can be found in:
+The above script generate a set of .csv files of averaged RSAs of the 21 objects (in a 21x21 similarity matrix) by ROI and subject, which can be found in:
 `tesser_successor/Data/items_betas/averaged/[ROI]/[SubjNum]_[ROI]_allevents_scrambled_ItemSim.csv`
 
 The above scripts also generate a set of .csv files of averaged within- and across-community RSA similarity across subjects for each ROI, which can be found in `tesser_successor/Data/item_betas/averaged` within: 
