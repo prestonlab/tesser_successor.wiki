@@ -89,11 +89,6 @@ This has overall within/across community similarity by subject and ROI.
 This has overall within/across community by ROI, i.e. averaged across all subjects. 
 
 
-## Item-Level RSA -- Structured Portions of Runs
-* `RSA_allevents_structured.ipynb`
-* `RSA_allevents_structured_trialsrem.ipynb`
-
-
 ##  LS-Means Averaged RSA -- Scrambled Portions of Runs 
 * `RSA_LSMeans_scrambled.ipynb`
 
